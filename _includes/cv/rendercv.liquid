@@ -39,8 +39,12 @@
             {% endif %}
             {% if organization or entry.location or entry.date or entry.start_date %}
               <div class="text-muted mb-1">
-                {% if organization %}<span class="mr-2">{{ organization | escape }}</span>{% endif %}
-                {% if entry.location %}<span class="mr-2">{{ entry.location | escape }}</span>{% endif %}
+                {% if organization -%}
+                  <span class="mr-2">{{ organization | escape }}</span>
+                {%- endif %}
+                {% if entry.location -%}
+                  <span class="mr-2">{{ entry.location | escape }}</span>
+                {%- endif %}
                 {% if entry.start_date %}
                   {{ entry.start_date | append: '-01' | date: '%b %Y' }} –
                   {% if entry.end_date == 'present' %}
