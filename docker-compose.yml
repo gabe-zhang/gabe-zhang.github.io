@@ -1,13 +1,9 @@
-# this file uses prebuilt image in dockerhub
 services:
   jekyll:
-    image: amirpourmand/al-folio:v0.16.0
     build: .
     ports:
-      - 8080:8080
-      - 35729:35729
+      - "127.0.0.1:${JEKYLL_PORT:-8081}:8080"
     volumes:
-      - .:/srv/jekyll
-    command: bash -c "bundle install && /tmp/entry_point.sh"
+      - .:/srv/jekyll:ro
     environment:
-      - JEKYLL_ENV=development
+      JEKYLL_ENV: development

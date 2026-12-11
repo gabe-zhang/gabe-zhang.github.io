@@ -12,11 +12,12 @@ profile:
     Yuan (Gabriel) Zhang
     <span class="d-block" lang="zh-Hans">章远</span>
 
-news: true # includes a list of news items
+announcements:
+  enabled: true
+  scrollable: true
+  limit: 3
 selected_papers: true
 social: true # includes social icons at the bottom of the page
-nav: true
-nav_order: 1
 ---
 
 I am a Ph.D. student in Mechanical Engineering at North Dakota State University (NDSU), where I develop real-time computer vision systems for autonomous agricultural robotics. My work focuses on precision weed control through edge AI deployment on NVIDIA Jetson platforms—achieving 8.6x inference speedup via TensorRT optimization—with multi-process architectures for sensor integration and safety-critical control.

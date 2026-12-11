@@ -7,18 +7,18 @@
 {% if site.footer_fixed %}
   <footer class="fixed-bottom" role="contentinfo">
     <div class="container mt-0">
-      &copy; <span class="d-none d-sm-inline">Copyright</span> {{ site.time | date: '%Y' }}
+      &copy; <span class="footer-desktop">Copyright</span> {{ site.time | date: '%Y' }}
       {{ site.first_name }}
       {{ site.middle_name }}
       {{ site.last_name -}}
-      <span class="d-none d-sm-inline">.</span>
+      <span class="footer-desktop">.</span>
       {{ site.footer_text }}
       {% if site.impressum_path %}
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
       {% endif %}
       {% if site.last_updated %}
-        <span class="d-none d-sm-inline">Last updated: {{ 'now' | date: '%B %d, %Y' }}.</span>
-        <span class="d-sm-none text-nowrap">&middot; Updated {{ 'now' | date: '%b %d' }}</span>
+        <span class="footer-desktop">Last updated: {{ 'now' | date: '%B %d, %Y' }}.</span>
+        <span class="footer-mobile text-nowrap">&middot; Updated {{ 'now' | date: '%b %d' }}</span>
       {% endif %}
       {{ figure_credits_link }}
     </div>
@@ -26,7 +26,7 @@
 {% else %}
   <footer class="sticky-bottom mt-5" role="contentinfo">
     {% if site.newsletter.enabled %}
-      {% include scripts/newsletter.liquid %}
+      {% include plugins/al_newsletter_form_center.liquid %}
     {% endif %}
 
     <div class="container">

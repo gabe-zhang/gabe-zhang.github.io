@@ -1,41 +1,16 @@
-FROM ruby:latest
-ENV DEBIAN_FRONTEND noninteractive
+FROM ruby:4.0.10-slim
 
-Label MAINTAINER Amir Pourmand
-
-RUN apt-get update -y && apt-get install -y --no-install-recommends \
-    locales \
-    imagemagick \
-    build-essential \
-    zlib1g-dev \
-    jupyter-nbconvert \
-    inotify-tools procps && \
-    apt-get clean && rm -rf /var/lib/apt/lists/* /var/cache/apt/archives/*
-
-
-RUN sed -i '/en_US.UTF-8/s/^# //g' /etc/locale.gen && \
-    locale-gen
-
-
-ENV LANG=en_US.UTF-8 \
-    LANGUAGE=en_US:en \
-    LC_ALL=en_US.UTF-8 \
-    JEKYLL_ENV=production
-
-RUN mkdir /srv/jekyll
-
-ADD Gemfile.lock /srv/jekyll
-ADD Gemfile /srv/jekyll
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        build-essential git imagemagick jupyter-nbconvert nodejs zlib1g-dev \
+    && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /srv/jekyll
 
-# install jekyll and dependencies
-RUN gem install jekyll bundler
+COPY Gemfile Gemfile.lock ./
+ENV BUNDLE_FROZEN=true
+RUN bundle install --jobs 4 --retry 3
 
-RUN bundle install --no-cache
-# && rm -rf /var/lib/gems/3.1.0/cache
+COPY bin/entry_point.sh /usr/local/bin/serve-site
 EXPOSE 8080
-
-COPY bin/entry_point.sh /tmp/entry_point.sh
-
-CMD ["/tmp/entry_point.sh"]
+CMD ["serve-site"]

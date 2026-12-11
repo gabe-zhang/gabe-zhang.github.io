@@ -1,0 +1,25 @@
+.post .profile .more-info {
+  margin-block: 5px;
+  font-family: inherit;
+  font-size: large;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer .footer-desktop {
+  display: none;
+}
+
+@media (min-width: 576px) {
+  .post .profile {
+    width: 20%;
+  }
+
+  footer .footer-desktop {
+    display: inline;
+  }
+
+  footer .footer-mobile {
+    display: none;
+  }
+}
