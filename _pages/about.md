@@ -13,6 +13,7 @@ profile:
     <span class="d-block" lang="zh-Hans">章远</span>
 
 news: true # includes a list of news items
+selected_papers: true
 social: true # includes social icons at the bottom of the page
 nav: true
 nav_order: 1

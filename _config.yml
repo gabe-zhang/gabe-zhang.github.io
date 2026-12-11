@@ -343,6 +343,7 @@ filtered_bibtex_keywords:
     poster,
     preview,
     preview_alt,
+    preview_caption,
     selected,
     slides,
     supp,

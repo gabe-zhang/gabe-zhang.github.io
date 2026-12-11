@@ -1,3 +1,9 @@
+{% capture figure_credits_link %}
+  {% if page.selected_papers or page.permalink == '/publications/' %}
+    <span class="text-nowrap">&middot; <a href="{{ '/publications/#figure-credits' | relative_url }}">Figure credits</a></span>
+  {% endif %}
+{% endcapture %}
+
 {% if site.footer_fixed %}
   <footer class="fixed-bottom" role="contentinfo">
     <div class="container mt-0">
@@ -11,6 +17,7 @@
       {% if site.last_updated %}
         Last updated: {{ 'now' | date: '%B %d, %Y' }}.
       {% endif %}
+      {{ figure_credits_link }}
     </div>
   </footer>
 {% else %}
@@ -30,6 +37,7 @@
       {% if site.last_updated %}
         Last updated: {{ 'now' | date: '%B %d, %Y' }}.
       {% endif %}
+      {{ figure_credits_link }}
     </div>
   </footer>
 {% endif %}
