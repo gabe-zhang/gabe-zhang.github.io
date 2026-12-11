@@ -1,9 +1,10 @@
 ---
 layout: page
 title: "Campaign Finance Visualization"
-description: A visual data exploration of campaign finance data
+description: Visual exploration of U.S. federal campaign finance data from 2008 to 2020.
 importance: 2
 category: "Data Science"
+github: https://github.com/gabe-zhang/cf-dataviz
 ---
 
 ### Quick Summary

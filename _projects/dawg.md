@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Dawg
-description: Your AI-Powered Home Assistant
+description: Voice-controlled environmental monitoring on a DE10-Nano with Azure speech services.
 importance: 2
 category: "Software"
+github: https://github.com/gabe-zhang/dawg
 ---
 
 ### Quick Summary

@@ -5,7 +5,6 @@
 title: Yuan (Gabriel) Zhang # the website title (if blank, full name will be used instead)
 first_name: Yuan
 last_name: Zhang
-email: yuanzzhang3@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Portfolio of Yuan (Gabriel) Zhang - Researcher in Computer Vision & Agricultural Robotics.
 keywords: computer-vision, efficient-deep-learning, edge-ai, agricultural-robotics, deep-learning, machine-learning, robotics, portfolio # add your own keywords or leave empty
@@ -72,7 +71,7 @@ github_username: gabe-zhang
 # mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 linkedin_username: gabe-zhang
 # telegram_username: # your Telegram user name
-# scholar_userid: # your Google Scholar ID
+scholar_userid: kq6UHCgAAAAJ
 # semanticscholar_id: # your Semantic Scholar ID
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 orcid_id: 0009-0005-2415-3612 # your ORCID ID
@@ -103,7 +102,7 @@ orcid_id: 0009-0005-2415-3612 # your ORCID ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 
 contact_note: >
-  Feel free to reach out on LinkedIn or email me for collaborations.
+  For collaborations, please email yuan [dot] zhang [dot] 2 [at] ndsu [dot] edu.
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

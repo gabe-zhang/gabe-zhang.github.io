@@ -1,10 +1,11 @@
 ---
 layout: page
 title: Paper2Summary
-description: Scientific paper summarization via LoRA fine-tuning
+description: Local scientific paper summarization with a LoRA-tuned Llama model and retrieval-based Q&A.
 importance: 1
 category: "LLM/NLP"
 img: /assets/img/paper2summary-cover.jpg
+github: https://github.com/gabe-zhang/paper2summary
 ---
 
 ### Quick Summary

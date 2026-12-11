@@ -1,15 +1,16 @@
 ---
 layout: page
 title: Projects
-permalink: /
-description: A curated selection of my technical projects.
+permalink: /projects/
+description: Research projects in agricultural robotics and computer vision, alongside machine learning and software projects.
 nav: true
-nav_order: 1
-display_categories: ["Computer Vision", "LLM/NLP", "Data Science", "Software"]
+nav_order: 3
+display_categories: ["Agricultural Robotics", "Computer Vision", "LLM/NLP", "Data Science", "Software"]
 horizontal: false
 ---
 
-<!-- pages/projects.md -->
+[View my public repositories on GitHub](https://github.com/{{ site.github_username }}?tab=repositories)
+
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->

@@ -2,7 +2,7 @@
 layout: page
 title: FaceMood
 description: AI-Powered Mental Health Support
-importance: 1
+importance: 3
 category: "Computer Vision"
 img: /assets/img/facemood-cover.png
 ---

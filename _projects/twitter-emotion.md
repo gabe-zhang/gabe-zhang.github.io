@@ -1,19 +1,19 @@
 ---
 layout: page
-title: Twitter Emotion Recognition
-description: Sentiment Analysis on Twitter data
+title: Twitter Emotion Classification
+description: BERT classifier for six emotions in English-language social media text.
 importance: 2
 category: "LLM/NLP"
+github: https://github.com/gabe-zhang/twitter-emotion-classification
 related_publications: false
 ---
 
-### Quick Summary
+This project fine-tunes BERT on roughly 20,000 English Twitter messages to classify sadness, joy, love, anger, fear, and surprise. The public repository reports a weighted F1 score of 0.9399 for the cased BERT model.
 
-- Performed sentiment analysis on 20K emotion dataset from Hugging Face to identify user emotions for improving personalized content and mental health support services in Python
-- Employed oversampling techniques to correct class imbalance and fine-tuned the pre-trained BERT model via data parallelism on a multi-GPU cluster with PyTorch, achieving an average F1 score of 0.91
+[GitHub repository]({{ page.github }}) · [Hugging Face demo](https://huggingface.co/spaces/gabe-zhang/twitter-emotion-bert-demo) · [Model](https://huggingface.co/gabe-zhang/twitter-emotion-bert)
 
-### Project Report
+### Original team report
 
 <iframe src="https://drive.google.com/file/d/1Ve2jK9fLDa4HZiaB4fAXfBGyJdZmoQBL/preview" width="100%" height="600px" allow="autoplay"></iframe>
 
-For more detailed project information, please visit the GitHub repo: <https://github.com/Marklong7/NLP_emotion_classification>
+[Original team repository](https://github.com/Marklong7/NLP_emotion_classification)
