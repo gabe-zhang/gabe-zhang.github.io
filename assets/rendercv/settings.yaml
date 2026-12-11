@@ -1,0 +1,8 @@
+settings:
+  render_command:
+    # Output paths are relative to _data/cv.yml.
+    typst_path: ../assets/rendercv/rendercv_output/Yuan_Zhang_CV.typ
+    pdf_path: ../assets/rendercv/rendercv_output/Yuan_Zhang_CV.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true

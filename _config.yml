@@ -224,6 +224,7 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
+  - assets/rendercv/
 keep_files:
   - CNAME
   - .nojekyll

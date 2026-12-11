@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Yuan (Gabriel) Zhang",
-    "position": "Research Assistant - Computer Vision & Agricultural Robotics at USDA ARS",
+    "position": "Research Assistant - Computer Vision & Agricultural Robotics at NDSU",
     "image": "",
     "email": "",
     "phone": "",
@@ -39,10 +39,10 @@
   ],
   "work": [
     {
-      "name": "US Department of Agriculture (USDA) Agricultural Research Service (ARS)",
+      "name": "North Dakota State University",
       "position": "Research Assistant - Computer Vision & Agricultural Robotics",
       "location": "Fargo, ND",
-      "url": "https://www.ars.usda.gov/",
+      "url": "https://www.ndsu.edu/",
       "startDate": "May 2025",
       "endDate": "Present",
       "highlights": [

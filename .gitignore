@@ -8,5 +8,6 @@ _site
 .tweet-cache
 node_modules/
 vendor
+/assets/rendercv/rendercv_output/
 TODO.md
 CLAUDE.md

@@ -1,0 +1,166 @@
+cv:
+  name: Yuan (Gabriel) Zhang
+  email: yuan.zhang.2@ndsu.edu
+  social_networks:
+    - network: LinkedIn
+      username: gabe-zhang
+    - network: GitHub
+      username: gabe-zhang
+
+  sections:
+    Education:
+      - institution: North Dakota State University
+        location: Fargo, ND
+        degree: Ph.D.
+        area: Mechanical Engineering
+        start_date: "2026-08"
+        end_date: present
+        highlights:
+          - "Fall 2026 in progress: CSCI 779 Advanced Machine Learning, ME 676 Mechatronics, and ME 790 Seminar."
+      - institution: Northwestern University
+        location: Evanston, IL
+        degree: M.S.
+        area: Machine Learning and Data Science
+        start_date: "2023-09"
+        end_date: "2024-12"
+        highlights:
+          - "GPA: 3.93/4.00"
+      - institution: University of California, Irvine
+        location: Irvine, CA
+        degree: B.S.
+        area: Data Science
+        start_date: "2019-08"
+        end_date: "2023-06"
+        highlights:
+          - "Cum Laude (Top 16%); GPA: 3.88/4.00"
+
+    Research Interests:
+      - >-
+        Agricultural robotics, with a focus on autonomous navigation, mobile
+        robot control, field coverage planning, and on-device computer vision.
+
+    Research Experience:
+      - company: North Dakota State University
+        position: Research Assistant
+        location: Fargo, ND
+        start_date: "2025-05"
+        end_date: present
+        highlights:
+          - >-
+            Generated crop-row waypoints from drone imagery so the rover could
+            follow routes without a manual teach run. Maximum tracking error
+            was 0.16 m over 1,480 m against a manually established reference.
+          - >-
+            Benchmarked FP16 TensorRT weed segmentation on 47 field images.
+            Inference on Jetson Xavier took 90 ms per image, down from 600 ms.
+          - >-
+            Built a dual-camera interface for the Bonsai Amiga so operators
+            could adjust spray zones, monitor weed detections, and stop or
+            resume the rover. Integrated stereo depth for obstacle-triggered
+            stops.
+          - >-
+            Deployed a four-channel Raspberry Pi 5 and Arduino irrigation
+            system in a 20-pot greenhouse trial, with soil-moisture control and
+            data logging and plotting. Ran YOLO26n plant detection on the Pi
+            using a Coral USB Edge TPU.
+
+    Publications:
+      - title: "Chemical-free Weed Management Technologies: A Comparative Review of Thermal and Mechanical Approaches"
+        authors: [S. Baek, S. M. Istiak, M. Aftabi Talami, Y. Zhang, S. Eshkabilov, Y. Kim, J. Y. Kim]
+        journal: Smart Agricultural Technology
+        date: 2026
+        doi: 10.1016/j.atech.2026.102817
+      - title: Waypoint Generation for Autonomous Navigation of an Agricultural EV Robot
+        authors: [Y. Zhang, J. Y. Kim]
+        journal: ASABE Annual International Meeting
+        date: 2026
+        doi: 10.13031/aim.202601373
+      - title: Resource Optimization of Autonomous EV Robot for Thermal Weeding
+        authors: [S. Baek, Y. Zhang, S. Eshkabilov, Y. Kim, J. Y. Kim]
+        journal: ASABE Annual International Meeting
+        date: 2026
+        doi: 10.13031/aim.202601685
+      - title: Impact of Turning Operations and Fieldwork Patterns on the Efficiency of an Agricultural EV Robot
+        authors: [S. Baek, M. Aftabi-Talami, Y. Zhang, S. Eshkabilov, Y. Kim, J. Y. Kim]
+        journal: Research Square
+        date: 2026
+        doi: 10.21203/rs.3.rs-10987896/v1
+        summary: Preprint. Under review at Scientific Reports.
+
+    Presentations:
+      - name: Autonomous Navigation of an Agricultural EV Robot
+        date: "2026-10"
+        summary: >-
+          Y. Zhang. Seminar presentation at the 14th Bimonthly NDSU–Seoul
+          National University (SNU) Joint Seminar, online.
+      - name: Low-Cost Wireless Precision Irrigation for Controlled Environment Agriculture
+        location: Fargo, ND
+        date: "2026-09"
+        summary: >-
+          Y. Zhang and J. Y. Kim. Oral presentation at the 3rd Annual North
+          Dakota Controlled Environment Agriculture (CEA) Conference.
+      - name: Waypoint Generation for Autonomous Navigation of an Agricultural EV Robot
+        location: Indianapolis, IN
+        date: "2026-07"
+        summary: Y. Zhang. Oral presentation at the ASABE Annual International Meeting.
+
+    Industry Experience:
+      - company: SS&C Intralinks
+        position: Data Science Engineer Intern
+        location: Waltham, MA
+        start_date: "2024-07"
+        end_date: "2024-09"
+        highlights:
+          - >-
+            Built a CLIP and PyTorch pipeline for language identification in
+            scanned PDFs, achieving 98% accuracy across 14 languages at
+            approximately 0.3 seconds per document. Projected annual OCR cost
+            savings were $300,000.
+          - >-
+            Improved top-1 accuracy from 89% to 98% by filtering blank and
+            image-heavy pages before inference. Added configurable confidence
+            thresholds for downstream OCR and retrieval workflows.
+          - >-
+            Benchmarked 30 vision-language models on AWS GPU instances across
+            accuracy, latency, and memory use.
+
+    Graduate Projects:
+      - name: AI Chatbot for Lead Qualification
+        start_date: "2024-09"
+        end_date: "2024-12"
+        summary: Northwestern University capstone with Kavi Global
+        highlights:
+          - >-
+            Co-developed a GPT-4o chatbot that qualified leads and booked
+            consultations. It achieved 81% response accuracy across 180+ test
+            cases and went live in February 2025.
+      - name: Multi-Agent Retrieval for Drilling Analytics
+        start_date: "2023-10"
+        end_date: "2024-06"
+        summary: Northwestern University practicum with Nabors
+        highlights:
+          - >-
+            Developed a multi-agent retrieval-augmented generation system for
+            drilling KPI queries, combining semantic search and reranking with
+            a Streamlit interface.
+
+    Certification:
+      - name: FAA Part 107 Remote Pilot Certificate
+        date: "2025-12"
+
+    Technical Skills:
+      - label: Computer Vision
+        details: OpenCV, Ultralytics, TensorRT
+      - label: ML
+        details: PyTorch (Lightning), Transformers, scikit-learn
+      - label: Robotics
+        details: Farm-ng Amiga SDK, NVIDIA Jetson, Arduino, Raspberry Pi, Coral Edge TPU
+      - label: Languages / Tools
+        details: Python, C++, R, SQL, QGIS, Linux, Git, Docker
+
+design:
+  theme: classic
+  page:
+    size: us-letter
+    show_footer: false
+    show_top_note: false
