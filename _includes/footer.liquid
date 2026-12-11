@@ -10,7 +10,8 @@
       &copy; <span class="d-none d-sm-inline">Copyright</span> {{ site.time | date: '%Y' }}
       {{ site.first_name }}
       {{ site.middle_name }}
-      {{ site.last_name }}<span class="d-none d-sm-inline">.</span>
+      {{ site.last_name -}}
+      <span class="d-none d-sm-inline">.</span>
       {{ site.footer_text }}
       {% if site.impressum_path %}
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
