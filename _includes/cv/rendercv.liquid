@@ -1,13 +1,13 @@
 {% assign cv = site.data.cv.cv %}
 <div class="card mt-3 p-3">
   <p class="card-title font-weight-medium">{{ cv.name | escape }}</p>
-  <div>
+  <div class="cv-profile-links">
     {% for profile in cv.social_networks %}
       {% case profile.network %}
         {% when 'GitHub' %}
-          <a class="mr-3" href="https://github.com/{{ profile.username | url_encode }}">GitHub</a>
+          <a href="https://github.com/{{ profile.username | url_encode }}">GitHub</a>
         {% when 'LinkedIn' %}
-          <a class="mr-3" href="https://www.linkedin.com/in/{{ profile.username | url_encode }}">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/{{ profile.username | url_encode }}">LinkedIn</a>
       {% endcase %}
     {% endfor %}
   </div>
@@ -16,15 +16,15 @@
 {% for section in cv.sections %}
   <section class="card mt-3 p-3">
     <h2 id="{{ section[0] | slugify }}" class="card-title h4 font-weight-medium">{{ section[0] | escape }}</h2>
-    <ul class="list-group list-group-flush mb-0">
+    <ul class="cv-entries" role="list">
       {% for entry in section[1] %}
-        <li class="list-group-item">
+        <li class="cv-entry">
           {% if entry.label %}
             <strong>{{ entry.label | escape }}</strong>
             {{ entry.details | markdownify | remove: '<p>' | remove: '</p>' }}
           {% elsif entry.title or entry.name or entry.institution or entry.company %}
             {% assign title = entry.title | default: entry.name | default: entry.position | default: entry.degree %}
-            <h3 class="h6 font-weight-bold" data-toc-skip>
+            <h3 class="cv-entry-title" data-toc-skip>
               {% if entry.doi %}
                 <a href="https://doi.org/{{ entry.doi | escape }}">{{ title | escape }}</a>
               {% elsif entry.area %}
@@ -38,12 +38,12 @@
               <div>{{ entry.authors | join: ', ' | escape }}</div>
             {% endif %}
             {% if organization or entry.location or entry.date or entry.start_date %}
-              <div class="text-muted mb-1">
+              <div class="cv-entry-meta">
                 {% if organization -%}
-                  <span class="mr-2">{{ organization | escape }}</span>
+                  <span>{{ organization | escape }}</span>
                 {%- endif %}
                 {% if entry.location -%}
-                  <span class="mr-2">{{ entry.location | escape }}</span>
+                  <span>{{ entry.location | escape }}</span>
                 {%- endif %}
                 {% if entry.start_date %}
                   {{ entry.start_date | append: '-01' | date: '%b %Y' }} –
