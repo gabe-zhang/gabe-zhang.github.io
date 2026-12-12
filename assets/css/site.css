@@ -1,3 +1,16 @@
+:root {
+  --site-secondary-text: #595959;
+}
+
+html:not([data-theme="dark"]) {
+  --global-theme-color: #4e2a84;
+  --global-hover-color: var(--global-theme-color);
+}
+
+html[data-theme="dark"] {
+  --site-secondary-text: #b8bfc5;
+}
+
 .post .profile .more-info {
   margin-block: 5px;
   font-family: inherit;
@@ -36,6 +49,7 @@ body:has(footer.fixed-bottom) #back-to-top:not(.hidden) {
 .cv .cv-entry {
   padding: 0.75rem 1.25rem;
   border-top: 1px solid var(--global-divider-color);
+  font-weight: 400;
 }
 
 .cv .cv-entry-title {
@@ -47,8 +61,17 @@ body:has(footer.fixed-bottom) #back-to-top:not(.hidden) {
   margin-bottom: 0.25rem;
 }
 
-.cv .cv-entry-meta > span {
+.cv .cv-entry-meta > span:not(:last-child) {
   margin-inline-end: 0.75rem;
+}
+
+.cv .cv-entry-date,
+.projects .card .card-text {
+  color: var(--site-secondary-text);
+}
+
+.projects .card .card-text {
+  font-weight: 400;
 }
 
 footer .footer-desktop {
