@@ -3,7 +3,7 @@
 }
 
 html:not([data-theme="dark"]) {
-  --global-theme-color: #4e2a84;
+  --global-theme-color: #00583d;
   --global-hover-color: var(--global-theme-color);
 }
 
