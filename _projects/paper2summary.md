@@ -40,7 +40,7 @@ Tools: Python, PyTorch, PEFT, Hugging Face, Weights & Biases
 </style>
 <div class="video-container">
 <iframe 
-    src="https://www.youtube.com/embed/NsxGwMrflAE" 
+    src="https://www.youtube.com/embed/SqDGsJR9OOI"
     title="Paper2Summary single-document Q&A"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
     allowfullscreen>
