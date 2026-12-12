@@ -8,9 +8,13 @@ github: https://github.com/gabe-zhang/twitter-emotion-classification
 related_publications: false
 ---
 
-This project fine-tunes BERT on roughly 20,000 English Twitter messages to classify sadness, joy, love, anger, fear, and surprise. The public repository reports a weighted F1 score of 0.9399 for the cased BERT model.
+<ul class="project-resources" aria-label="Project resources">
+  <li><a href="https://huggingface.co/spaces/gabe-zhang/twitter-emotion-bert-demo">Demo</a></li>
+  <li><a href="{{ page.github }}">Code</a></li>
+  <li><a href="https://huggingface.co/gabe-zhang/twitter-emotion-bert">Model</a></li>
+</ul>
 
-[GitHub repository]({{ page.github }}) · [Hugging Face demo](https://huggingface.co/spaces/gabe-zhang/twitter-emotion-bert-demo) · [Model](https://huggingface.co/gabe-zhang/twitter-emotion-bert)
+The model was fine-tuned on roughly 20,000 messages labeled sadness, joy, love, anger, fear, or surprise. The public repository reports a weighted F1 of 0.9399 for the cased BERT model.
 
 ### Original team report
 

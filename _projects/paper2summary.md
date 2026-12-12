@@ -8,14 +8,19 @@ img: /assets/img/paper2summary-cover.jpg
 github: https://github.com/gabe-zhang/paper2summary
 ---
 
+<ul class="project-resources" aria-label="Project resources">
+  <li><a href="https://www.youtube.com/watch?v=NSxGwMrflAE">Video</a></li>
+  <li><a href="{{ page.github }}">Code</a></li>
+</ul>
+
 ### Quick Summary
 
-- Developed a scientific paper summarization system by LoRA fine-tuning Llama-3.2-1B-Instruct on 20K arXiv papers, training only 0.07% of parameters (~850K) with 10K token context support (~28 hours on single RTX A6000)
+- Fine-tuned Llama-3.2-1B-Instruct on 20,000 arXiv papers, updating 0.07% of the model’s parameters (~850,000) in about 28 hours on one RTX A6000. The model supports a 10,000-token context.
 - Achieved +51% ROUGE-2 and +37% ROUGE-3 improvement over base model on 6,440-sample test set
 
 Tools: Python, PyTorch, PEFT, Hugging Face, Weights & Biases
 
-### Video Demo
+### Video
 
  <style>
     .video-container {
@@ -41,5 +46,3 @@ Tools: Python, PyTorch, PEFT, Hugging Face, Weights & Biases
     allowfullscreen>
 </iframe>
 </div>
-
-For more detailed project information, please visit the GitHub repo: <https://github.com/gabe-zhang/paper2summary>

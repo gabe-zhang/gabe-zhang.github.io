@@ -7,13 +7,17 @@ category: "Software"
 github: https://github.com/gabe-zhang/dawg
 ---
 
+<ul class="project-resources" aria-label="Project resources">
+  <li><a href="https://www.youtube.com/watch?v=EtBA6CRWnsU">Video</a></li>
+  <li><a href="{{ page.github }}">Code</a></li>
+</ul>
+
 ### Quick Summary
 
-- Designed and implemented an end-to-end IoT smart home device for real-time environmental monitoring
-- Integrated a natural voice interface between the DE10-Nano FPGA board and Azure cloud services
-- Developed robust reporting for sensor readings (temperature, brightness, humidity) with human-like phrasing and edge case handling for reliability in diverse conditions.
+- Built a smart-home device that reports temperature, brightness, and humidity in response to spoken requests.
+- Connected the DE10-Nano FPGA board to Azure speech services and added conversational responses and edge-case handling.
 
-### Video Demo
+### Video
 
  <style>
     .video-container {
@@ -39,5 +43,3 @@ github: https://github.com/gabe-zhang/dawg
     allowfullscreen>
 </iframe>
 </div>
-
-For more detailed project information, please visit the GitHub repo: <https://github.com/gabe-zhang/dawg>.

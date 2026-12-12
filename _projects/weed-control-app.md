@@ -7,6 +7,8 @@ category: "Agricultural Robotics"
 github: https://github.com/gabe-zhang/weed-control-app
 ---
 
-The companion app runs on the Amiga Brain and displays bounding boxes and grid views from the robot’s separate weed detection service. Operators can start and stop that service and monitor nearby obstacles using depth from an OAK-D stereo camera.
+<ul class="project-resources" aria-label="Project resources">
+  <li><a href="{{ page.github }}">Code</a></li>
+</ul>
 
-[GitHub repository]({{ page.github }})
+From the Amiga Brain, operators can start or stop the separate weed detection service and switch between bounding-box and grid views. An OAK-D stereo camera provides depth for obstacle monitoring.

@@ -7,6 +7,8 @@ category: "Computer Vision"
 github: https://github.com/gabe-zhang/oak-camera-toolkit
 ---
 
-A set of Python tools for OAK-D cameras built with DepthAI v3. The toolkit measures obstacle distance using stereo depth, runs object detection on the RGB stream, and provides a GUI for device setup and diagnostics.
+<ul class="project-resources" aria-label="Project resources">
+  <li><a href="{{ page.github }}">Code</a></li>
+</ul>
 
-[GitHub repository]({{ page.github }})
+The Python tools use DepthAI v3 to estimate obstacle distance from stereo depth and show detections on the RGB stream. A graphical interface supports camera setup and troubleshooting.

@@ -24,14 +24,22 @@ I am a Ph.D. student in Mechanical Engineering at North Dakota State University 
 
 Previously: MS in Machine Learning & Data Science, Northwestern University; BS in Data Science, UC Irvine.
 
-**Research Interests**
-
-- Autonomous navigation for agricultural robots
-- Mobile robot control
-- Field coverage planning
-- On-device computer vision for crop and weed perception
-
-**Featured Projects**
-
-- [Agri-Waypoint Generator]({{ '/projects/agri-waypoint-generator/' | relative_url }}) plans crop-row routes from drone imagery.
-- [Sugarbeet Weed Detection and Segmentation]({{ '/projects/weed-segmentation/' | relative_url }}) distinguishes crops from weeds using on-device computer vision.
+<section class="research-projects" aria-labelledby="research-heading">
+  <h2 id="research-heading">Research</h2>
+  <div class="research-project-list">
+    <article class="research-project">
+      {% include figure.liquid path="assets/img/publication_preview/waypoint-field-route.jpg" alt="Red waypoints trace a serpentine route through crop rows" sizes="112px" %}
+      <div>
+        <h3><a href="{{ '/projects/agri-waypoint-generator/' | relative_url }}">Field navigation</a></h3>
+        <p>Agri-Waypoint Generator uses drone imagery to plan crop-row routes for the Farm-ng Amiga without a manual teach run.</p>
+      </div>
+    </article>
+    <article class="research-project">
+      {% include figure.liquid path="assets/img/sugarbeet-weed-seg-cover.jpg" alt="Segmentation overlay marking sugarbeets in green and weeds in orange" sizes="112px" %}
+      <div>
+        <h3><a href="{{ '/projects/weed-segmentation/' | relative_url }}">On-device weed perception</a></h3>
+        <p>The sugarbeet perception pipeline uses a Jetson Xavier NX to distinguish crops from weeds in field imagery.</p>
+      </div>
+    </article>
+  </div>
+</section>
