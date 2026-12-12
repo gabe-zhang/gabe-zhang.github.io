@@ -9,7 +9,7 @@ github: https://github.com/gabe-zhang/paper2summary
 ---
 
 <ul class="project-resources" aria-label="Project resources">
-  <li><a href="https://www.youtube.com/watch?v=NSxGwMrflAE">Video</a></li>
+  <li><a href="https://www.youtube.com/watch?v=SqDGsJR9OOI">Video</a></li>
   <li><a href="{{ page.github }}">Code</a></li>
 </ul>
 
@@ -41,7 +41,7 @@ Tools: Python, PyTorch, PEFT, Hugging Face, Weights & Biases
 <div class="video-container">
 <iframe 
     src="https://www.youtube.com/embed/NsxGwMrflAE" 
-    title="YouTube video player" 
+    title="Paper2Summary single-document Q&A"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
     allowfullscreen>
 </iframe>
