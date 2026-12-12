@@ -1,35 +1,27 @@
-name: Prettier code formatter
+name: Check formatting
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   check:
-    # available images: https://github.com/actions/runner-images#available-images
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.PAT }}
       - name: Setup Node.js ⚙️
         uses: actions/setup-node@v4
-      - name: Install Prettier 💾
-        run: npm install --save-dev --save-exact prettier @shopify/prettier-plugin-liquid
-      - name: Prettier Check 🔎
-        id: prettier
-        run: npx prettier . --check
-      - name: Prettify code
-        # https://docs.github.com/en/actions/learn-github-actions/expressions#failure
-        if: ${{ failure() }}
-        run: npx prettier . --write
-      - name: Push the change
-        if: ${{ failure() && steps.prettier.conclusion == 'failure' }}
-        uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: Prettify changes from last commit
+          node-version: "24"
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Check formatting
+        run: npx prettier . --check

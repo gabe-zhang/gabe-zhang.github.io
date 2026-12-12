@@ -44,6 +44,11 @@ jobs:
         with:
           ruby-version: "4.0.10"
           bundler-cache: true
+      - name: Audit al-folio overrides
+        run: |
+          if ! bundle exec al-folio upgrade overrides audit --fail-on-stale; then
+            echo "::warning::Review the al-folio override audit before updating the theme."
+          fi
       - name: Setup Python 🐍
         uses: actions/setup-python@v5
         with:
