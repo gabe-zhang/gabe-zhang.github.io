@@ -1,4 +1,17 @@
 {% assign cv = site.data.cv.cv %}
+{% if cv.sections.size > 0 %}
+  <details class="cv-section-menu">
+    <summary>Jump to section</summary>
+    <nav aria-label="CV sections">
+      <ul>
+        {% for section in cv.sections %}
+          <li><a href="#{{ section[0] | slugify }}">{{ section[0] | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </details>
+{% endif %}
+
 <div class="card mt-3 p-3">
   <p class="card-title font-weight-medium">{{ cv.name | escape }}</p>
   <div class="cv-profile-links">
