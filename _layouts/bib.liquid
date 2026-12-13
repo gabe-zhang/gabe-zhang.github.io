@@ -4,7 +4,13 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}">
     <!-- Title -->
-    <h3 class="title">{{ entry.title }}</h3>
+    <h3 class="title">
+      {% if entry.detail_page %}
+        <a class="publication-title-link" href="{{ entry.detail_page | relative_url }}">{{ entry.title }}</a>
+      {% else %}
+        {{ entry.title }}
+      {% endif %}
+    </h3>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}

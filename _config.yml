@@ -391,6 +391,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    detail_page,
     google_scholar_id,
     html,
     inspirehep_id,

@@ -47,9 +47,9 @@ cv:
         end_date: present
         highlights:
           - >-
-            Generated crop-row waypoints from drone imagery so the rover could
-            follow routes without a manual teach run. Maximum tracking error
-            was 0.16 m over 1,480 m against a manually established reference.
+            Generated crop-row waypoints from drone imagery without a manual
+            teach run. The generated path deviated by at most 0.16 m over
+            1,480 m from an AB-line baseline visually aligned with crop rows.
           - >-
             Benchmarked FP16 TensorRT weed segmentation on 47 field images.
             Inference on Jetson Xavier took 90 ms per image, down from 600 ms.
