@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+exporter=word
+if [[ ${1:-} == --libreoffice ]]; then
+  exporter=libreoffice
+  shift
+fi
+
+if [[ $# != 2 ]]; then
+  printf 'Usage: %s [--libreoffice] SOURCE.docx OUTPUT.pdf\n' "$0" >&2
+  exit 2
+fi
+
+if [[ ${1,,} != *.docx || ${2,,} != *.pdf ]]; then
+  printf 'Provide a .docx source and a .pdf output.\n' >&2
+  exit 2
+fi
+
+script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+windows_temp=$(powershell.exe -NoProfile -NonInteractive -Command '[IO.Path]::GetTempPath()' | tr -d '\r')
+scratch=$(mktemp -d -- "$(wslpath -u "$windows_temp")/site-cv.XXXXXXXX")
+trap 'rm -r -- "$scratch"' EXIT
+
+if [[ $exporter == libreoffice ]]; then
+  program_files=$(powershell.exe -NoProfile -NonInteractive -Command '$env:ProgramFiles' | tr -d '\r')
+  soffice="$(wslpath -u "$program_files")/LibreOffice/program/soffice.com"
+  if [[ ! -x $soffice ]]; then
+    printf 'LibreOffice for Windows was not found at %s.\n' "$soffice" >&2
+    exit 1
+  fi
+
+  python3 "$script_dir/prepare-cv-for-writer.py" "$1" "$scratch/CV.docx"
+  # Use an isolated profile so an open Writer session cannot take over.
+  cd -- "$scratch"
+  timeout 120s "$soffice" "-env:UserInstallation=file:///$(wslpath -m "$scratch/profile")" \
+    --headless --convert-to pdf:writer_pdf_Export --outdir . CV.docx
+  cd -- - > /dev/null
+else
+  # Run the script from a Windows-local path under the normal execution policy.
+  cp -- "$script_dir/export-cv.ps1" "$scratch/export-cv.ps1"
+  timeout 120s powershell.exe -NoProfile -NonInteractive \
+    -File "$(wslpath -aw "$scratch/export-cv.ps1")" \
+    -SourceDocx "$(wslpath -aw "$1")" \
+    -OutputPdf "$(wslpath -aw "$scratch/CV.pdf")"
+fi
+
+if [[ ! -s $scratch/CV.pdf || $(head -c 5 -- "$scratch/CV.pdf") != %PDF- ]]; then
+  printf 'The export did not produce a PDF.\n' >&2
+  exit 1
+fi
+cp -- "$scratch/CV.pdf" "$2"

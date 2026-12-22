@@ -26,10 +26,7 @@ social: true # includes social icons at the bottom of the page
       {% include figure.liquid path="assets/img/publication_preview/waypoint-field-route.jpg" alt="Red waypoints trace a serpentine route through crop rows" sizes="112px" %}
       <div>
         <h3><a href="{{ '/projects/agri-waypoint-generator/' | relative_url }}">Field navigation</a></h3>
-        <p>
-          Agri-Waypoint Generator uses drone imagery to plan crop-row routes for the Farm-ng Amiga without a manual teach run.
-          I compared the generated path with an AB-line baseline I aligned visually to the crop rows.
-        </p>
+        <p>A crop-row route planned from drone imagery differed from a reference line by <strong>4.6 cm on average</strong> over 1.48 km.</p>
       </div>
     </article>
     <article class="research-project">
@@ -37,8 +34,7 @@ social: true # includes social icons at the bottom of the page
       <div>
         <h3><a href="{{ '/projects/weed-segmentation/' | relative_url }}">On-device weed perception</a></h3>
         <p>
-          The sugarbeet perception pipeline uses a Jetson Xavier NX to distinguish crops from weeds in field imagery.
-          I optimized inference with TensorRT FP16 and measured the speedup on field images.
+          The rover distinguishes sugarbeets from weeds in field images. The optimized model ran <strong>6.64× faster</strong> in testing.
         </p>
       </div>
     </article>

@@ -16,7 +16,7 @@ cv:
         start_date: "2026-08"
         end_date: present
         highlights:
-          - "Fall 2026 in progress: CSCI 779 Advanced Machine Learning, ME 676 Mechatronics, and ME 790 Seminar."
+          - "Fall 2026 coursework: CSCI 779 Advanced Machine Learning, ME 676 Mechatronics, and ME 790 Seminar."
       - institution: Northwestern University
         location: Evanston, IL
         degree: M.S.
@@ -51,8 +51,9 @@ cv:
             teach run. The generated path deviated by at most 0.16 m over
             1,480 m from an AB-line baseline visually aligned with crop rows.
           - >-
-            Benchmarked FP16 TensorRT weed segmentation on 47 field images.
-            Inference on Jetson Xavier took 90 ms per image, down from 600 ms.
+            Benchmarked ERFNet on 47 field frames on a Jetson Xavier NX.
+            TensorRT FP16 reduced mean GPU forward-pass time from about 600 ms
+            to 90 ms per frame compared with PyTorch FP32 (6.6× faster).
           - >-
             Built a dual-camera interface for the Bonsai Amiga so operators
             could adjust spray zones, monitor weed detections, and stop or
