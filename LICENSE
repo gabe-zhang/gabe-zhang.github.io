@@ -1,7 +1,21 @@
+Yuan Zhang's original material
+
+Copyright (c) 2024 Yuan Zhang. All rights reserved.
+
+This notice covers original material owned by Yuan Zhang, including site
+text, images, documents, and custom code, except where another license is
+expressly stated. Permission is required to copy, modify, or redistribute
+this material unless otherwise permitted by law or an existing license.
+Third-party material is governed by its applicable terms.
+
+Upstream al-folio code
+
+The following MIT license applies to the upstream al-folio portions of
+this repository.
+
 The MIT License (MIT)
 
 Copyright (c) 2022 Maruan Al-Shedivat.
-Copyright (c) 2024 Yuan Zhang
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
