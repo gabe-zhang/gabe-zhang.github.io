@@ -8,13 +8,13 @@ img: /assets/img/sugarbeet-weed-seg-cover.jpg
 github: https://github.com/gabe-zhang/sugarbeet-weed-segmentation
 ---
 
-I built a vision pipeline that helps the rover distinguish sugarbeets from weeds and locate weeds in field images.
-
 <ul class="project-resources" aria-label="Project resources">
   <li><a href="https://github.com/gabe-zhang/sugarbeet-weed-detection">Detection code</a></li>
   <li><a href="{{ page.github }}">Segmentation code</a></li>
   <li><a href="{{ page.github }}/tree/brain">Jetson deployment branch</a></li>
 </ul>
+
+I built a vision pipeline that helps the rover distinguish sugarbeets from weeds and locate weeds in field images.
 
 ## What the rover sees
 

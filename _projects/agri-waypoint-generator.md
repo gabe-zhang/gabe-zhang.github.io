@@ -8,13 +8,13 @@ img: /assets/img/agri-waypoint-generator-cover.png
 github: https://github.com/gabe-zhang/agri-waypoint-generator
 ---
 
-I built the desktop planner and waypoint generation workflow. Operators can prepare a route without first driving the rover through the field to record waypoints.
-
 <ul class="project-resources" aria-label="Project resources">
-  <li><a href="https://doi.org/10.13031/aim.202601373">Paper</a></li>
   <li><a href="{{ page.github }}">Code</a></li>
-  <li><a href="{{ '/assets/pdf/Waypoint_Generation_Presentation.pdf' | relative_url }}">Slides (PDF)</a></li>
+  <li><a href="https://doi.org/10.13031/aim.202601373">Paper</a></li>
+  <li><a href="{{ '/assets/pdf/Waypoint_Generation_Presentation.pdf' | relative_url }}">Slides</a></li>
 </ul>
+
+I built the desktop planner and waypoint generation workflow. Operators can prepare a route without first driving the rover through the field to record waypoints.
 
 ## From drone imagery to a rover route
 

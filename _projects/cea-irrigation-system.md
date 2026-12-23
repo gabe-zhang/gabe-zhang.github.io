@@ -10,7 +10,7 @@ github: https://github.com/gabe-zhang/cea-irrigation-system
 
 <ul class="project-resources" aria-label="Project resources">
   <li><a href="{{ page.github }}">Code</a></li>
-  <li><a href="{{ '/assets/pdf/Low-Cost-Irrigation_Slides.pdf' | relative_url }}">Slides (PDF)</a></li>
+  <li><a href="{{ '/assets/pdf/Low-Cost-Irrigation_Slides.pdf' | relative_url }}">Slides</a></li>
 </ul>
 
 From the desktop interface, operators can switch between manual and automatic watering, monitor sensor readings, and review watering history. A Raspberry Pi 5 and Arduino handle sensing and pump control. A pan-tilt camera captures images for the YOLO detector, which runs on a Google Coral Edge TPU.

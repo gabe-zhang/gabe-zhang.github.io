@@ -8,8 +8,8 @@ github: https://github.com/gabe-zhang/dawg
 ---
 
 <ul class="project-resources" aria-label="Project resources">
-  <li><a href="https://www.youtube.com/watch?v=EtBA6CRWnsU">Video</a></li>
   <li><a href="{{ page.github }}">Code</a></li>
+  <li><a href="https://www.youtube.com/watch?v=EtBA6CRWnsU">Video</a></li>
 </ul>
 
 ### Quick Summary

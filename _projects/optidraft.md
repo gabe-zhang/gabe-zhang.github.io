@@ -8,8 +8,8 @@ img: /assets/img/optidraft-cover.png
 ---
 
 <ul class="project-resources" aria-label="Project resources">
-  <li><a href="https://optidraft.github.io/optidraft/">Demo</a></li>
   <li><a href="https://github.com/optidraft/lol-draft-pick">Code</a></li>
+  <li><a href="https://optidraft.github.io/optidraft/">Demo</a></li>
 </ul>
 
 ### Quick Summary

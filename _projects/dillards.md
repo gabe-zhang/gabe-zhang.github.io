@@ -8,8 +8,8 @@ img: /assets/img/dillards-cover.jpg
 ---
 
 <ul class="project-resources" aria-label="Project resources">
-  <li><a href="https://drive.google.com/file/d/1YVFyaYHRFi5i68LV6iKovaxK8xmPdrF5/view">Report</a></li>
   <li><a href="https://github.com/nu-mlds-group/dillards-return-prediction">Code</a></li>
+  <li><a href="https://drive.google.com/file/d/1YVFyaYHRFi5i68LV6iKovaxK8xmPdrF5/view">Report</a></li>
 </ul>
 
 ### Quick Summary
@@ -19,7 +19,3 @@ img: /assets/img/dillards-cover.jpg
 - Achieved 78% purchase precision and 58% return recall with 227% projected ROI (~$590K)
 
 Tools: Python, Scikit-learn, PostgreSQL
-
-### Project Report
-
-<iframe src="https://drive.google.com/file/d/1YVFyaYHRFi5i68LV6iKovaxK8xmPdrF5/preview" width="100%" height="600px" allow="autoplay"></iframe>

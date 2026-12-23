@@ -9,8 +9,8 @@ github: https://github.com/gabe-zhang/paper2summary
 ---
 
 <ul class="project-resources" aria-label="Project resources">
-  <li><a href="https://www.youtube.com/watch?v=SqDGsJR9OOI">Video</a></li>
   <li><a href="{{ page.github }}">Code</a></li>
+  <li><a href="https://www.youtube.com/watch?v=SqDGsJR9OOI">Video</a></li>
 </ul>
 
 ### Quick Summary
